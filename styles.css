@@ -1,4 +1,4 @@
-/* Vorosh Nepal Pvt. Ltd. — studio site */
+/* AR Production — studio site */
 :root {
   --bg: #0d0a1f;
   --bg2: #15112e;
@@ -156,6 +156,33 @@ footer a:hover { color: var(--text); }
   html { scroll-behavior: auto; }
 }
 
+/* gameplay videos */
+.ctas-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.reel { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.clip { margin: 0; text-align: center; }
+.phone-v { width: 100%; max-width: 270px; margin: 0 auto; border-radius: 36px; padding: 8px; background: #05040c;
+  border: 1px solid rgba(255,255,255,.16); box-shadow: 0 30px 60px rgba(0,0,0,.55), 0 0 60px rgba(255,79,163,.18); }
+.phone-v video { display: block; width: 100%; aspect-ratio: 9 / 20; object-fit: cover; border-radius: 29px; background: #1d0b35; }
+.clip figcaption { margin-top: 18px; color: var(--muted); font-size: 15px; }
+.clip figcaption b { display: block; color: var(--text); font-size: 19px; margin-bottom: 4px; }
+
+/* app details */
+.specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 28px; }
+.specs div { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; }
+.specs span { display: block; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+.specs b { font-size: 16px; }
+.info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.info { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+.info h4 { font-size: 20px; margin: 0 0 8px; }
+.info p { color: var(--muted); margin: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.chips span { font-size: 13px; font-weight: 800; padding: 5px 12px; border-radius: 999px; color: var(--c);
+  background: color-mix(in srgb, var(--c) 14%, transparent); border: 1px solid color-mix(in srgb, var(--c) 45%, transparent); }
+.chips span.bad { opacity: .75; border-style: dashed; }
+.worlds { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+.worlds i { font-style: normal; font-weight: 800; font-size: 13px; padding: 6px 12px; border-radius: 10px; color: #fff; }
+.privacy-note { text-align: center; color: var(--muted); margin-top: 28px; font-size: 15px; }
+
 /* responsive */
 @media (max-width: 900px) {
   .game, .about { grid-template-columns: 1fr; }
@@ -163,10 +190,19 @@ footer a:hover { color: var(--text); }
   .phones { height: 440px; max-width: 420px; margin: 0 auto; width: 100%; }
   .phone { width: 190px; }
   .cards { grid-template-columns: 1fr; }
+  .info-grid { grid-template-columns: 1fr 1fr; }
+  .specs { grid-template-columns: repeat(3, 1fr); }
+  .reel { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .phone-v { border-radius: 24px; padding: 5px; } .phone-v video { border-radius: 20px; }
+  .clip figcaption { font-size: 13px; } .clip figcaption b { font-size: 16px; }
 }
 @media (max-width: 560px) {
   .nav ul { display: none; }
   .features { grid-template-columns: 1fr; }
+  .info-grid { grid-template-columns: 1fr; }
+  .specs { grid-template-columns: 1fr 1fr; }
+  .reel { grid-template-columns: 1fr; gap: 36px; }
+  .phone-v { max-width: 240px; }
   .hero { padding: 64px 0 56px; }
   .eyebrow { font-size: 11px; letter-spacing: 1.5px; padding: 5px 12px; }
   .phones { height: 380px; }
